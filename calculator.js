@@ -28,8 +28,3 @@ console.log(calculate(5, 3, "*"));
 function add(a, b) {
     return a + b;
 }
-
-const oddEven = function(num){
-    if (a % 2 === 0) return "even";
-    return "odd";
-}
